@@ -8,7 +8,7 @@ func main() {
 	var nama1, nama2, nama3 string
 	var tunggak1, tunggak2, tunggak3 int
 
-	const harga = 10000000 // harga sewa perbulan
+	const harga = 1000000 // harga sewa perbulan
 
 	var pendapatan int
 	var pilihan int
